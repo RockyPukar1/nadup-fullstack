@@ -1,0 +1,16 @@
+# local
+-> our device
+
+# connection
+-> other people device
+
+# Static
+-> non-changing
+-> fixed
+
+# Dynamic
+-> changeable
+
+# UI
+-> User Interface
+-> What the user sees

@@ -1,0 +1,17 @@
+-> Computer Network
+# PAN
+-> Personal Area Network
+-> eg: Bluetooth, Hotspot, Wi-Fi
+# LAN
+-> Local Area Network
+-> more than one house
+# MAN
+-> Metropolitian Area Network
+-> Around city
+-> Metropolitan Government school, Metropolitian -> Ward
+# WAN
+-> Wide Area Network
+-> Around country
+-> Worldlink, NTC, Ncell
+# Internet
+-> One or more than one country

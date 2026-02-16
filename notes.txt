@@ -1,0 +1,69 @@
+# Web Development
+-> Website
+  -> collection of web(hyper links) pages
+
+# Version
+a) 1.0(Static/Non-interaction) -> Starting of internet(1981)
+b) 2.0(Dynamic/Interaction) -> start(early 2010)
+c) 3.0(Blockchain)
+
+# Web Site
+1. Frontend(UI)
+      A
+      |
+      | (Connection)
+      | Waiter
+      |
+      V
+2. Backend(Logic)
+      A
+      |
+      |(Query)
+      |
+      V
+3. Database(Collection of related data) (Food)
+
+# Facebook login
+1. Frontend(Request)
+-> login form
+-> email/phone, password
+-> login
+-> load
+
+2. Backend(Response)
+-> check if email/phone is registered
+-> checks password
+-> friend list, news feed, likes, comment
+
+3. Database(kitchen) -> Data(Food)
+-> store information about user, user detail(phone, email, password),
+  user comment, friends
+
+# Types of database
+1. relational(SQL)
+-> MySQL, PostgresSQL
+-> table
+pukar
+ |
+ |
+pukar-friends
+ |
+ |
+rakesh
+ |
+ |
+rakesh school
+ |
+ |
+rakesh teacher
+
+2. Non-relational(No-SQL, MongoDB)
+pukar -> {
+  friends: {
+    rakesh: {
+      school: {
+        teacher: "
+      }
+    }
+  }
+}

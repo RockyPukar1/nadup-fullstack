@@ -1,0 +1,36 @@
+Frontend
+button -> click -> like
+-
+triggers backend
+-
+Backend
+- check
+  if (
+    video is already liked
+    -> db(check if video is present)
+    -> db(user->like, if this video is in the user like list)
+  ):
+    (
+      decrease/remove like count
+      -> db(video->likeCount + 1)
+    )
+  else:
+    if (video is disliked):
+      decrease/remove dislike count
+
+    increase/add like count
+
+- check
+  if (video is already disliked):
+    decrease/remove dislike count
+  else:
+    if (video is liked):
+      decrease/remove like count
+    
+    increase/add dislike count
+
+[
+  "video 1"
+  "video 5"
+  "video 17"
+]
