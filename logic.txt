@@ -1,0 +1,38 @@
+Electronic
+-> On(1/true)/Off(0/false)(Logic Gate)
+Electrical
+-> On/Off
+
+ASCII(America Standard Code Information Interchange)
+-> 32 -> 100000 -> On Off Off Off Off Off
+
+Truthy
+-> Other than Falsy values are truthy
+
+Falsy
+-> 0
+-> False
+-> ""
+-> []
+-> {}
+-> None
+
+1. And
+  -> All must be True
+  a. "Hello" and ""
+  -> True    xand False
+  -> True
+2. Or
+  -> At least one True 
+  -> "Hello" or ""
+  -> True or False
+  -> False
+*. Mixture of And Or
+  -> True and (False or True and (True or False and False))
+  -> True
+4. Not(X)
+-> Reverse
+Xand
+Xor
+
+False or False
